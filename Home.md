@@ -15,3 +15,12 @@ To launch the lidar:
 rosparam set urg_node/serial_port /dev/ttyACM0
 rosrun urg_node urg_node
 ```
+
+In order to run the GPS test, do:
+```bash
+python2 examples/testGPS.py
+```
+In order to run the Compass test, do:
+```bash
+python2 examples/testCompass.py
+```
