@@ -24,3 +24,8 @@ In order to run the Compass test, do:
 ```bash
 python2 examples/testCompass.py
 ```
+
+
+
+Compass Library found here:
+https://github.com/helscream/HMC5883L_Header_Arduino_Auto_calibration
