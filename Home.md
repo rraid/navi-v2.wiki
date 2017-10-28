@@ -11,27 +11,27 @@ python2 examples/testCompass.py
 
 
 
-Compass Library found here:
-https://github.com/helscream/HMC5883L_Header_Arduino_Auto_calibration
-
-
-/////////////////////////////////////////////////////////////////////////
-Flashing TX2 on Orbitty Carrier:
-
-Install JetPack L4T on Host computer
-    -Install all recommended packages
-Once installed, download this support package for the orbitty:
-     http://www.connecttech.com/ftp/Drivers/CTI-L4T-V105.tgz
-Follow the readme in order to properly install the support packages
-
-Once installed, flash the orbitty
-
-Once flashed, install the rest of these required libraries:
-    numpy -- 'sudo apt-get install python_numpy'
-    scipy -- 'sudo apt-get install python_scipy'
-    cmake
-        Download: https://cmake.org/download/
-        Install: https://cmake.org/install/
-    Zed
-        Download: https://www.stereolabs.com/developers/downloads/ZED_SDK_Linux_JTX2_v2.1.2.run
+Compass Library found here:  
+https://github.com/helscream/HMC5883L_Header_Arduino_Auto_calibration  
+  
+  
+/////////////////////////////////////////////////////////////////////////  
+Flashing TX2 on Orbitty Carrier:  
+  
+Install JetPack L4T on Host computer  
+    -Install all recommended packages  
+Once installed, download this support package for the orbitty:  
+     http://www.connecttech.com/ftp/Drivers/CTI-L4T-V105.tgz  
+Follow the readme in order to properly install the support packages  
+  
+Once installed, flash the orbitty  
+  
+Once flashed, install the rest of these required libraries:  
+    numpy -- 'sudo apt-get install python_numpy'  
+    scipy -- 'sudo apt-get install python_scipy'  
+    cmake  
+        Download: https://cmake.org/download/  
+        Install: https://cmake.org/install/  
+    Zed  
+        Download: https://www.stereolabs.com/developers/downloads/ZED_SDK_Linux_JTX2_v2.1.2.run  
     
