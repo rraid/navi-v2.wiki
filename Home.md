@@ -34,4 +34,6 @@ Once flashed, install the rest of these required libraries:
         Install: https://cmake.org/install/  
     Zed  
         Download: https://www.stereolabs.com/developers/downloads/ZED_SDK_Linux_JTX2_v2.1.2.run  
-    
+
+After installing everything, we want to use the python wrapper for zed, to do so uninstall the current opencv by following this guide:
+        https://jkjung-avt.github.io/opencv3-on-tx2/
