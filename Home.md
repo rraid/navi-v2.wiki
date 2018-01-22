@@ -27,8 +27,8 @@ Follow the readme in order to properly install the support packages
 Once installed, flash the orbitty  
   
 Once flashed, install the rest of these required libraries:  
-    numpy -- 'sudo apt-get install python_numpy'  
-    scipy -- 'sudo apt-get install python_scipy'  
+    numpy -- 'sudo apt-get install python-numpy'  
+    scipy -- 'sudo apt-get install python-scipy'  
     cmake  
         Download: https://cmake.org/download/  
         Install: https://cmake.org/install/  
