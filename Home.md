@@ -25,6 +25,10 @@ Once installed, download this support package for the orbitty:
 Follow the readme in order to properly install the support packages  
   
 Once installed, flash the orbitty  
+
+After this, Install a fix in order to have the tx2 work with arduino. Follow this guide:
+https://devtalk.nvidia.com/default/topic/1001789/jetson-tx2/do-i-need-to-install-ftdi-kernel-module-for-tx2-and-teensy-3-2-arduino-/
+
   
 Once flashed, install the rest of these required libraries:  
     numpy -- 'sudo apt-get install python-numpy'  
