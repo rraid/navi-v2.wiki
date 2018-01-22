@@ -35,5 +35,9 @@ Once flashed, install the rest of these required libraries:
     Zed  
         Download: https://www.stereolabs.com/developers/downloads/ZED_SDK_Linux_JTX2_v2.1.2.run  
 
+
+**NOTE: Redid installation for tx2 and did not have to reinstall opencv, so maybe it was fixed in a new jetpack version
+
+
 After installing everything, we want to use the python wrapper for zed, to do so uninstall the current opencv by following this guide:
         https://jkjung-avt.github.io/opencv3-on-tx2/
