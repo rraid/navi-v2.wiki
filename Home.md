@@ -14,6 +14,8 @@ python2 examples/testCompass.py
 Compass Library found here:  
 https://github.com/helscream/HMC5883L_Header_Arduino_Auto_calibration  
   
+
+Note when working with arduino: The thing is really finick so make sure all of the pins are set up correctly. The compass needs to be away from metal objects or else the magnetic field around it becomes affected. The gps only reads its location when the red light on top of it is blinking
   
 /////////////////////////////////////////////////////////////////////////  
 Flashing TX2 on Orbitty Carrier:  
